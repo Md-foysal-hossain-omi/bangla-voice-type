@@ -1,0 +1,5 @@
+*.exe
+*.wav
+key.dat
+log.txt
+history.json
